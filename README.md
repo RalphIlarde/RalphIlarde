@@ -10,7 +10,7 @@ I am currently learning and improving my skills in information systems, programm
 
 **West Visayas State University**  
 Bachelor of Science in Information Systems  
-3rd Year Student
+4th Year Student
 
 ## 🛠️ Skills and Interests
 
