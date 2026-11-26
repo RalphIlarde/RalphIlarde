@@ -11,6 +11,7 @@ I am currently learning and improving my skills in information systems, programm
 **West Visayas State University**  
 Bachelor of Science in Information Systems  
 4th Year Student
+Major in Business Analytics
 
 ## 🛠️ Skills and Interests
 
